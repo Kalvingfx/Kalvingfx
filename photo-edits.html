@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Photo Edits - Kalvin's Portfolio</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Animated Background -->
+  <div class="bg-animation">
+    <div class="floating-shapes"></div>
+  </div>
+
+  <!-- Navigation -->
+  <header class="header">
+    <nav class="nav">
+      <div class="nav-brand" style="display: flex; align-items: center; gap: 0.75rem;">
+          <img src="asset/LOGO/kalvin graphics logo.png" alt="Kalvin Graphics" style="height: 40px; width: auto;">
+          <span style="font-size: 1.5rem; font-weight: 700; background: linear-gradient(45deg, var(--accent-color), var(--primary-color)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">KALVIN GRAPHICS</span>
+        </div>
+      <ul class="nav-menu">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="projects.html" class="nav-link active">Projects</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="nav-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="projects" style="padding: 8rem 0 4rem;">
+      <div class="container">
+        <div class="section-header">
+          <!-- Breadcrumb Navigation -->
+          <div style="text-align: center; margin-bottom: 1rem;">
+            <nav style="display: inline-flex; align-items: center; gap: 0.5rem; font-size: 0.9rem; color: rgba(255,255,255,0.7);">
+              <a href="index.html" style="color: rgba(255,255,255,0.7); text-decoration: none; transition: color 0.3s ease;" onmouseover="this.style.color='rgba(255,255,255,1)'" onmouseout="this.style.color='rgba(255,255,255,0.7)'">Home</a>
+              <span style="color: rgba(255,255,255,0.5);">/</span>
+              <a href="projects.html" style="color: rgba(255,255,255,0.7); text-decoration: none; transition: color 0.3s ease;" onmouseover="this.style.color='rgba(255,255,255,1)'" onmouseout="this.style.color='rgba(255,255,255,0.7)'">Projects</a>
+              <span style="color: rgba(255,255,255,0.5);">/</span>
+              <span style="color: #0891b2; font-weight: 500;">Photo Edits</span>
+            </nav>
+          </div>
+          <h1 class="section-title">Photo Edits</h1>
+          <p class="section-subtitle">Professional photo editing and retouching services that bring your images to life</p>
+        </div>
+        
+        <!-- Category Navigation -->
+        <div style="text-align: center; margin-bottom: 3rem;">
+          <a href="projects.html" class="btn btn-secondary" style="margin: 0.25rem;">← Back to Projects</a>
+          <a href="logo-works.html" class="btn btn-secondary" style="margin: 0.25rem;">Logo Works</a>
+          <a href="banner-designs.html" class="btn btn-secondary" style="margin: 0.25rem;">Banner Designs</a>
+          <a href="3d-works.html" class="btn btn-secondary" style="margin: 0.25rem;">3D Works</a>
+        </div>
+
+        <div class="projects-grid">
+          <div class="project-card glass-card">
+            <div class="project-image-wrapper">
+              <img src="asset/asset pics/solomon_tigab.jpg" alt="Portrait Retouching" class="project-image">
+              <div class="project-overlay">
+                <h3 class="project-title">Portrait Retouching</h3>
+                <p class="project-category">Portrait Enhancement</p>
+              </div>
+            </div>
+            <div style="padding: 1.5rem;">
+              <h4 style="margin-bottom: 0.5rem; color: #8b5cf6;">Portrait Retouching</h4>
+              <p style="color: rgba(255,255,255,0.8); font-size: 0.9rem; margin-bottom: 1rem;">
+                Professional portrait retouching with natural-looking enhancements. Skin smoothing, blemish removal, 
+                and color correction while maintaining authentic appearance.
+              </p>
+              <div style="display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1rem;">
+                <span style="padding: 0.25rem 0.75rem; background: rgba(139,92,246,0.2); border-radius: 20px; font-size: 0.8rem;">Retouching</span>
+                <span style="padding: 0.25rem 0.75rem; background: rgba(102,126,234,0.2); border-radius: 20px; font-size: 0.8rem;">Portrait</span>
+                <span style="padding: 0.25rem 0.75rem; background: rgba(118,75,162,0.2); border-radius: 20px; font-size: 0.8rem;">Enhancement</span>
+              </div>
+              <p style="font-size: 0.85rem; opacity: 0.7;">Created with Photoshop, Lightroom</p>
+            </div>
+          </div>
+
+          <div class="project-card glass-card">
+            <div class="project-image-wrapper">
+              <img src="asset/asset pics/solomon_tigab.jpg" alt="Product Photography" class="project-image">
+              <div class="project-overlay">
+                <h3 class="project-title">Product Photography</h3>
+                <p class="project-category">Commercial Editing</p>
+              </div>
+            </div>
+            <div style="padding: 1.5rem;">
+              <h4 style="margin-bottom: 0.5rem; color: #8b5cf6;">Product Photography</h4>
+              <p style="color: rgba(255,255,255,0.8); font-size: 0.9rem; margin-bottom: 1rem;">
+                High-end product photo editing for e-commerce and marketing. Background removal, color correction, 
+                and shadow creation to make products stand out.
+              </p>
+              <div style="display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1rem;">
+                <span style="padding: 0.25rem 0.75rem; background: rgba(139,92,246,0.2); border-radius: 20px; font-size: 0.8rem;">Product</span>
+                <span style="padding: 0.25rem 0.75rem; background: rgba(102,126,234,0.2); border-radius: 20px; font-size: 0.8rem;">Commercial</span>
+                <span style="padding: 0.25rem 0.75rem; background: rgba(118,75,162,0.2); border-radius: 20px; font-size: 0.8rem;">E-commerce</span>
+              </div>
+              <p style="font-size: 0.85rem; opacity: 0.7;">Created with Photoshop, Capture One</p>
+            </div>
+          </div>
+
+          <div class="project-card glass-card">
+            <div class="project-image-wrapper">
+              <img src="asset/asset pics/solomon_tigab.jpg" alt="Landscape Enhancement" class="project-image">
+              <div class="project-overlay">
+                <h3 class="project-title">Landscape Enhancement</h3>
+                <p class="project-category">Nature Photography</p>
+              </div>
+            </div>
+            <div style="padding: 1.5rem;">
+              <h4 style="margin-bottom: 0.5rem; color: #8b5cf6;">Landscape Enhancement</h4>
+              <p style="color: rgba(255,255,255,0.8); font-size: 0.9rem; margin-bottom: 1rem;">
+                Dramatic landscape photo editing with enhanced colors, contrast adjustments, and atmospheric effects 
+                to bring out the natural beauty of outdoor scenes.
+              </p>
+              <div style="display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1rem;">
+                <span style="padding: 0.25rem 0.75rem; background: rgba(139,92,246,0.2); border-radius: 20px; font-size: 0.8rem;">Landscape</span>
+                <span style="padding: 0.25rem 0.75rem; background: rgba(102,126,234,0.2); border-radius: 20px; font-size: 0.8rem;">Nature</span>
+                <span style="padding: 0.25rem 0.75rem; background: rgba(118,75,162,0.2); border-radius: 20px; font-size: 0.8rem;">Enhancement</span>
+              </div>
+              <p style="font-size: 0.85rem; opacity: 0.7;">Created with Lightroom, Photoshop</p>
+            </div>
+          </div>
+
+          <div class="project-card glass-card">
+            <div class="project-image-wrapper">
+              <img src="asset/asset pics/solomon_tigab.jpg" alt="Fashion Photo Editing" class="project-image">
+              <div class="project-overlay">
+                <h3 class="project-title">Fashion Photo Editing</h3>
+                <p class="project-category">Fashion & Beauty</p>
+              </div>
+            </div>
+            <div style="padding: 1.5rem;">
+              <h4 style="margin-bottom: 0.5rem; color: #8b5cf6;">Fashion Photo Editing</h4>
+              <p style="color: rgba(255,255,255,0.8); font-size: 0.9rem; margin-bottom: 1rem;">
+                High-fashion photo editing with skin smoothing, color grading, and artistic effects. 
+                Perfect for magazines, lookbooks, and fashion campaigns.
+              </p>
+              <div style="display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1rem;">
+                <span style="padding: 0.25rem 0.75rem; background: rgba(139,92,246,0.2); border-radius: 20px; font-size: 0.8rem;">Fashion</span>
+                <span style="padding: 0.25rem 0.75rem; background: rgba(102,126,234,0.2); border-radius: 20px; font-size: 0.8rem;">Beauty</span>
+                <span style="padding: 0.25rem 0.75rem; background: rgba(118,75,162,0.2); border-radius: 20px; font-size: 0.8rem;">Editorial</span>
+              </div>
+              <p style="font-size: 0.85rem; opacity: 0.7;">Created with Photoshop, Lightroom</p>
+            </div>
+          </div>
+
+          <div class="project-card glass-card">
+            <div class="project-image-wrapper">
+              <img src="asset/asset pics/solomon_tigab.jpg" alt="Event Photo Processing" class="project-image">
+              <div class="project-overlay">
+                <h3 class="project-title">Event Photo Processing</h3>
+                <p class="project-category">Event Photography</p>
+              </div>
+            </div>
+            <div style="padding: 1.5rem;">
+              <h4 style="margin-bottom: 0.5rem; color: #8b5cf6;">Event Photo Processing</h4>
+              <p style="color: rgba(255,255,255,0.8); font-size: 0.9rem; margin-bottom: 1rem;">
+                Batch processing for event photos with consistent color correction, exposure adjustments, 
+                and quick retouching for large volumes of images.
+              </p>
+              <div style="display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1rem;">
+                <span style="padding: 0.25rem 0.75rem; background: rgba(139,92,246,0.2); border-radius: 20px; font-size: 0.8rem;">Event</span>
+                <span style="padding: 0.25rem 0.75rem; background: rgba(102,126,234,0.2); border-radius: 20px; font-size: 0.8rem;">Batch</span>
+                <span style="padding: 0.25rem 0.75rem; background: rgba(118,75,162,0.2); border-radius: 20px; font-size: 0.8rem;">Processing</span>
+              </div>
+              <p style="font-size: 0.85rem; opacity: 0.7;">Created with Lightroom, Bridge</p>
+            </div>
+          </div>
+
+          <div class="project-card glass-card">
+            <div class="project-image-wrapper">
+              <img src="asset/asset pics/solomon_tigab.jpg" alt="Black & White Conversion" class="project-image">
+              <div class="project-overlay">
+                <h3 class="project-title">Black & White Conversion</h3>
+                <p class="project-category">Artistic Editing</p>
+              </div>
+            </div>
+            <div style="padding: 1.5rem;">
+              <h4 style="margin-bottom: 0.5rem; color: #8b5cf6;">Black & White Conversion</h4>
+              <p style="color: rgba(255,255,255,0.8); font-size: 0.9rem; margin-bottom: 1rem;">
+                Artistic black and white photo conversions with enhanced contrast and tonal range. 
+                Creating dramatic and timeless images from color photographs.
+              </p>
+              <div style="display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1rem;">
+                <span style="padding: 0.25rem 0.75rem; background: rgba(139,92,246,0.2); border-radius: 20px; font-size: 0.8rem;">B&W</span>
+                <span style="padding: 0.25rem 0.75rem; background: rgba(102,126,234,0.2); border-radius: 20px; font-size: 0.8rem;">Artistic</span>
+                <span style="padding: 0.25rem 0.75rem; background: rgba(118,75,162,0.2); border-radius: 20px; font-size: 0.8rem;">Conversion</span>
+              </div>
+              <p style="font-size: 0.85rem; opacity: 0.7;">Created with Photoshop, Silver Efex</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Editing Process Section -->
+        <div style="margin-top: 4rem;">
+          <div class="glass-card" style="padding: 2rem;">
+            <h3 style="margin-bottom: 1.5rem; color: #8b5cf6; text-align: center;">Photo Editing Process</h3>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 2rem; text-align: center;">
+              <div>
+                <div style="font-size: 2.5rem; margin-bottom: 1rem;">📸</div>
+                <h4 style="margin-bottom: 0.5rem; color: #667eea;">Image Assessment</h4>
+                <p style="font-size: 0.9rem; opacity: 0.8;">
+                  Analyzing the original image to determine the best editing approach and required enhancements.
+                </p>
+              </div>
+              <div>
+                <div style="font-size: 2.5rem; margin-bottom: 1rem;">🎨</div>
+                <h4 style="margin-bottom: 0.5rem; color: #667eea;">Color Correction</h4>
+                <p style="font-size: 0.9rem; opacity: 0.8;">
+                  Adjusting exposure, contrast, white balance, and color grading for optimal visual impact.
+                </p>
+              </div>
+              <div>
+                <div style="font-size: 2.5rem; margin-bottom: 1rem;">✨</div>
+                <h4 style="margin-bottom: 0.5rem; color: #667eea;">Retouching & Enhancement</h4>
+                <p style="font-size: 0.9rem; opacity: 0.8;">
+                  Applying detailed retouching, removing imperfections, and enhancing key features while maintaining natural look.
+                </p>
+              </div>
+              <div>
+                <div style="font-size: 2.5rem; margin-bottom: 1rem;">🔍</div>
+                <h4 style="margin-bottom: 0.5rem; color: #667eea;">Quality Control</h4>
+                <p style="font-size: 0.9rem; opacity: 0.8;">
+                  Final review and optimization for different output formats ensuring consistent quality across all devices.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Services Offered -->
+        <div style="margin-top: 3rem;">
+          <div class="glass-card" style="padding: 2rem;">
+            <h3 style="margin-bottom: 1.5rem; color: #8b5cf6;">Editing Services Offered</h3>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.5rem;">
+              <div style="padding: 1rem; background: rgba(255,255,255,0.05); border-radius: 12px;">
+                <h4 style="margin-bottom: 0.5rem; color: #667eea;">🎭 Portrait Retouching</h4>
+                <p style="font-size: 0.9rem; color: rgba(255,255,255,0.8);">
+                  Skin smoothing, blemish removal, and natural enhancements for portraits and headshots.
+                </p>
+              </div>
+              <div style="padding: 1rem; background: rgba(255,255,255,0.05); border-radius: 12px;">
+                <h4 style="margin-bottom: 0.5rem; color: #667eea;">🏪 Product Editing</h4>
+                <p style="font-size: 0.9rem; color: rgba(255,255,255,0.8);">
+                  Background removal, shadow creation, and color correction for e-commerce product photos.
+                </p>
+              </div>
+              <div style="padding: 1rem; background: rgba(255,255,255,0.05); border-radius: 12px;">
+                <h4 style="margin-bottom: 0.5rem; color: #667eea;">🌄 Landscape Enhancement</h4>
+                <p style="font-size: 0.9rem; color: rgba(255,255,255,0.8);">
+                  Dramatic color grading and contrast adjustments for landscape and nature photography.
+                </p>
+              </div>
+              <div style="padding: 1rem; background: rgba(255,255,255,0.05); border-radius: 12px;">
+                <h4 style="margin-bottom: 0.5rem; color: #667eea;">⚡ Batch Processing</h4>
+                <p style="font-size: 0.9rem; color: rgba(255,255,255,0.8);">
+                  Efficient processing of large photo batches with consistent quality and style.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div style="text-align: center; margin-top: 3rem;">
+          <a href="projects.html" class="btn btn-secondary" style="margin: 0.5rem;">Back to All Projects</a>
+          <a href="contact.html" class="btn btn-primary" style="margin: 0.5rem;">Request Photo Editing</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2024 Kalvin. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

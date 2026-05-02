@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>3D Works - Kalvin's Portfolio</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Animated Background -->
+  <div class="bg-animation">
+    <div class="floating-shapes"></div>
+  </div>
+
+  <!-- Navigation -->
+  <header class="header">
+    <nav class="nav">
+      <div class="nav-brand" style="display: flex; align-items: center; gap: 0.75rem;">
+          <img src="asset/LOGO/kalvin graphics logo.png" alt="Kalvin Graphics" style="height: 40px; width: auto;">
+          <span style="font-size: 1.5rem; font-weight: 700; background: linear-gradient(45deg, var(--accent-color), var(--primary-color)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">KALVIN GRAPHICS</span>
+        </div>
+      <ul class="nav-menu">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="projects.html" class="nav-link active">Projects</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="nav-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="projects" style="padding: 8rem 0 4rem;">
+      <div class="container">
+        <div class="section-header">
+          <!-- Breadcrumb Navigation -->
+          <div style="text-align: center; margin-bottom: 1rem;">
+            <nav style="display: inline-flex; align-items: center; gap: 0.5rem; font-size: 0.9rem; color: rgba(255,255,255,0.7);">
+              <a href="index.html" style="color: rgba(255,255,255,0.7); text-decoration: none; transition: color 0.3s ease;" onmouseover="this.style.color='rgba(255,255,255,1)'" onmouseout="this.style.color='rgba(255,255,255,0.7)'">Home</a>
+              <span style="color: rgba(255,255,255,0.5);">/</span>
+              <a href="projects.html" style="color: rgba(255,255,255,0.7); text-decoration: none; transition: color 0.3s ease;" onmouseover="this.style.color='rgba(255,255,255,1)'" onmouseout="this.style.color='rgba(255,255,255,0.7)'">Projects</a>
+              <span style="color: rgba(255,255,255,0.5);">/</span>
+              <span style="color: #0891b2; font-weight: 500;">3D Works</span>
+            </nav>
+          </div>
+          <h1 class="section-title">3D Works</h1>
+          <p class="section-subtitle">Stunning 3D models, animations, and visualizations that bring imagination to life</p>
+        </div>
+        
+        <!-- Category Navigation -->
+        <div style="text-align: center; margin-bottom: 3rem;">
+          <a href="projects.html" class="btn btn-secondary" style="margin: 0.25rem;">← Back to Projects</a>
+          <a href="logo-works.html" class="btn btn-secondary" style="margin: 0.25rem;">Logo Works</a>
+          <a href="photo-edits.html" class="btn btn-secondary" style="margin: 0.25rem;">Photo Edits</a>
+          <a href="banner-designs.html" class="btn btn-secondary" style="margin: 0.25rem;">Banner Designs</a>
+        </div>
+
+        <div class="projects-grid">
+          <div class="project-card glass-card">
+            <div class="project-image-wrapper">
+              <img src="asset/asset pics/hamelen 2.png" alt="Character 3D Model" class="project-image">
+              <div class="project-overlay">
+                <h3 class="project-title">Character 3D Model</h3>
+                <p class="project-category">Character Design</p>
+              </div>
+            </div>
+            <div style="padding: 1.5rem;">
+              <h4 style="margin-bottom: 0.5rem; color: #8b5cf6;">Character 3D Model</h4>
+              <p style="color: rgba(255,255,255,0.8); font-size: 0.9rem; margin-bottom: 1rem;">
+                High-poly character model with detailed textures and realistic materials. 
+                Features advanced rigging and facial expressions for animation-ready use.
+              </p>
+              <div style="display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1rem;">
+                <span style="padding: 0.25rem 0.75rem; background: rgba(139,92,246,0.2); border-radius: 20px; font-size: 0.8rem;">Character</span>
+                <span style="padding: 0.25rem 0.75rem; background: rgba(102,126,234,0.2); border-radius: 20px; font-size: 0.8rem;">Modeling</span>
+                <span style="padding: 0.25rem 0.75rem; background: rgba(118,75,162,0.2); border-radius: 20px; font-size: 0.8rem;">Texturing</span>
+              </div>
+              <p style="font-size: 0.85rem; opacity: 0.7;">Created with Blender, ZBrush</p>
+            </div>
+          </div>
+
+          <div class="project-card glass-card">
+            <div class="project-image-wrapper">
+              <img src="asset/asset pics/hamelen 2.png" alt="Product Visualization" class="project-image">
+              <div class="project-overlay">
+                <h3 class="project-title">Product Visualization</h3>
+                <p class="project-category">Commercial 3D</p>
+              </div>
+            </div>
+            <div style="padding: 1.5rem;">
+              <h4 style="margin-bottom: 0.5rem; color: #8b5cf6;">Product Visualization</h4>
+              <p style="color: rgba(255,255,255,0.8); font-size: 0.9rem; margin-bottom: 1rem;">
+                Photorealistic product rendering for e-commerce and marketing. 
+                Features studio lighting, materials, and environment reflections.
+              </p>
+              <div style="display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1rem;">
+                <span style="padding: 0.25rem 0.75rem; background: rgba(139,92,246,0.2); border-radius: 20px; font-size: 0.8rem;">Product</span>
+                <span style="padding: 0.25rem 0.75rem; background: rgba(102,126,234,0.2); border-radius: 20px; font-size: 0.8rem;">Rendering</span>
+                <span style="padding: 0.25rem 0.75rem; background: rgba(118,75,162,0.2); border-radius: 20px; font-size: 0.8rem;">Lighting</span>
+              </div>
+              <p style="font-size: 0.85rem; opacity: 0.7;">Created with Blender, KeyShot</p>
+            </div>
+          </div>
+
+          <div class="project-card glass-card">
+            <div class="project-image-wrapper">
+              <img src="asset/asset pics/hamelen 2.png" alt="Architectural Visualization" class="project-image">
+              <div class="project-overlay">
+                <h3 class="project-title">Architectural Visualization</h3>
+                <p class="project-category">Architecture</p>
+              </div>
+            </div>
+            <div style="padding: 1.5rem;">
+              <h4 style="margin-bottom: 0.5rem; color: #8b5cf6;">Architectural Visualization</h4>
+              <p style="color: rgba(255,255,255,0.8); font-size: 0.9rem; margin-bottom: 1rem;">
+                Stunning architectural rendering of modern residential building. 
+                Features realistic materials, natural lighting, and landscape integration.
+              </p>
+              <div style="display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1rem;">
+                <span style="padding: 0.25rem 0.75rem; background: rgba(139,92,246,0.2); border-radius: 20px; font-size: 0.8rem;">Architecture</span>
+                <span style="padding: 0.25rem 0.75rem; background: rgba(102,126,234,0.2); border-radius: 20px; font-size: 0.8rem;">Visualization</span>
+                <span style="padding: 0.25rem 0.75rem; background: rgba(118,75,162,0.2); border-radius: 20px; font-size: 0.8rem;">Rendering</span>
+              </div>
+              <p style="font-size: 0.85rem; opacity: 0.7;">Created with 3ds Max, V-Ray</p>
+            </div>
+          </div>
+
+          <div class="project-card glass-card">
+            <div class="project-image-wrapper">
+              <img src="asset/asset pics/hamelen 2.png" alt="3D Animation" class="project-image">
+              <div class="project-overlay">
+                <h3 class="project-title">3D Animation</h3>
+                <p class="project-category">Motion Graphics</p>
+              </div>
+            </div>
+            <div style="padding: 1.5rem;">
+              <h4 style="margin-bottom: 0.5rem; color: #8b5cf6;">3D Animation</h4>
+              <p style="color: rgba(255,255,255,0.8); font-size: 0.9rem; margin-bottom: 1rem;">
+                Dynamic 3D animation for product showcase. Features smooth camera movements, 
+                particle effects, and cinematic lighting for engaging visual storytelling.
+              </p>
+              <div style="display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1rem;">
+                <span style="padding: 0.25rem 0.75rem; background: rgba(139,92,246,0.2); border-radius: 20px; font-size: 0.8rem;">Animation</span>
+                <span style="padding: 0.25rem 0.75rem; background: rgba(102,126,234,0.2); border-radius: 20px; font-size: 0.8rem;">Motion</span>
+                <span style="padding: 0.25rem 0.75rem; background: rgba(118,75,162,0.2); border-radius: 20px; font-size: 0.8rem;">Cinematic</span>
+              </div>
+              <p style="font-size: 0.85rem; opacity: 0.7;">Created with Blender, After Effects</p>
+            </div>
+          </div>
+
+          <div class="project-card glass-card">
+            <div class="project-image-wrapper">
+              <img src="asset/asset pics/hamelen 2.png" alt="Game Assets" class="project-image">
+              <div class="project-overlay">
+                <h3 class="project-title">Game Assets</h3>
+                <p class="project-category">Game Development</p>
+              </div>
+            </div>
+            <div style="padding: 1.5rem;">
+              <h4 style="margin-bottom: 0.5rem; color: #8b5cf6;">Game Assets</h4>
+              <p style="color: rgba(255,255,255,0.8); font-size: 0.9rem; margin-bottom: 1rem;">
+                Low-poly game assets optimized for real-time rendering. 
+                Includes environment props, weapons, and character accessories with PBR materials.
+              </p>
+              <div style="display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1rem;">
+                <span style="padding: 0.25rem 0.75rem; background: rgba(139,92,246,0.2); border-radius: 20px; font-size: 0.8rem;">Game Assets</span>
+                <span style="padding: 0.25rem 0.75rem; background: rgba(102,126,234,0.2); border-radius: 20px; font-size: 0.8rem;">Low Poly</span>
+                <span style="padding: 0.25rem 0.75rem; background: rgba(118,75,162,0.2); border-radius: 20px; font-size: 0.8rem;">PBR</span>
+              </div>
+              <p style="font-size: 0.85rem; opacity: 0.7;">Created with Blender, Substance Painter</p>
+            </div>
+          </div>
+
+          <div class="project-card glass-card">
+            <div class="project-image-wrapper">
+              <img src="asset/asset pics/hamelen 2.png" alt="Abstract 3D Art" class="project-image">
+              <div class="project-overlay">
+                <h3 class="project-title">Abstract 3D Art</h3>
+                <p class="project-category">Digital Art</p>
+              </div>
+            </div>
+            <div style="padding: 1.5rem;">
+              <h4 style="margin-bottom: 0.5rem; color: #8b5cf6;">Abstract 3D Art</h4>
+              <p style="color: rgba(255,255,255,0.8); font-size: 0.9rem; margin-bottom: 1rem;">
+                Experimental 3D abstract art exploring form, color, and texture. 
+                Features procedural geometry, complex materials, and artistic lighting.
+              </p>
+              <div style="display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1rem;">
+                <span style="padding: 0.25rem 0.75rem; background: rgba(139,92,246,0.2); border-radius: 20px; font-size: 0.8rem;">Abstract</span>
+                <span style="padding: 0.25rem 0.75rem; background: rgba(102,126,234,0.2); border-radius: 20px; font-size: 0.8rem;">Art</span>
+                <span style="padding: 0.25rem 0.75rem; background: rgba(118,75,162,0.2); border-radius: 20px; font-size: 0.8rem;">Experimental</span>
+              </div>
+              <p style="font-size: 0.85rem; opacity: 0.7;">Created with Blender, Houdini</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3D Workflow Section -->
+        <div style="margin-top: 4rem;">
+          <div class="glass-card" style="padding: 2rem;">
+            <h3 style="margin-bottom: 1.5rem; color: #8b5cf6; text-align: center;">3D Creation Workflow</h3>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 2rem; text-align: center;">
+              <div>
+                <div style="font-size: 2.5rem; margin-bottom: 1rem;">🎨</div>
+                <h4 style="margin-bottom: 0.5rem; color: #667eea;">Concept & Modeling</h4>
+                <p style="font-size: 0.9rem; opacity: 0.8;">
+                  Creating 3D models from concepts using polygonal modeling, sculpting, and procedural techniques.
+                </p>
+              </div>
+              <div>
+                <div style="font-size: 2.5rem; margin-bottom: 1rem;">🎭</div>
+                <h4 style="margin-bottom: 0.5rem; color: #667eea;">Texturing & Materials</h4>
+                <p style="font-size: 0.9rem; opacity: 0.8;">
+                  Applying realistic materials, textures, and PBR workflows for photorealistic results.
+                </p>
+              </div>
+              <div>
+                <div style="font-size: 2.5rem; margin-bottom: 1rem;">💡</div>
+                <h4 style="margin-bottom: 0.5rem; color: #667eea;">Lighting & Setup</h4>
+                <p style="font-size: 0.9rem; opacity: 0.8;">
+                  Setting up professional lighting rigs, cameras, and environments for optimal rendering.
+                </p>
+              </div>
+              <div>
+                <div style="font-size: 2.5rem; margin-bottom: 1rem;">🎬</div>
+                <h4 style="margin-bottom: 0.5rem; color: #667eea;">Rendering & Post</h4>
+                <p style="font-size: 0.9rem; opacity: 0.8;">
+                  High-quality rendering and post-production for final polished results and animations.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Software Expertise -->
+        <div style="margin-top: 3rem;">
+          <div class="glass-card" style="padding: 2rem;">
+            <h3 style="margin-bottom: 1.5rem; color: #8b5cf6;">Software & Tools Expertise</h3>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.5rem;">
+              <div style="padding: 1rem; background: rgba(255,255,255,0.05); border-radius: 12px;">
+                <h4 style="margin-bottom: 0.5rem; color: #667eea;">🔷 Blender</h4>
+                <p style="font-size: 0.9rem; color: rgba(255,255,255,0.8);">
+                  Complete 3D creation suite for modeling, animation, rendering, and simulation.
+                </p>
+              </div>
+              <div style="padding: 1rem; background: rgba(255,255,255,0.05); border-radius: 12px;">
+                <h4 style="margin-bottom: 0.5rem; color: #667eea;">🎨 ZBrush</h4>
+                <p style="font-size: 0.9rem; color: rgba(255,255,255,0.8);">
+                  Digital sculpting tool for high-detail character and organic modeling.
+                </p>
+              </div>
+              <div style="padding: 1rem; background: rgba(255,255,255,0.05); border-radius: 12px;">
+                <h4 style="margin-bottom: 0.5rem; color: #667eea;">🖼️ Substance Painter</h4>
+                <p style="font-size: 0.9rem; color: rgba(255,255,255,0.8);">
+                  Professional texturing software for PBR materials and realistic surface detailing.
+                </p>
+              </div>
+              <div style="padding: 1rem; background: rgba(255,255,255,0.05); border-radius: 12px;">
+                <h4 style="margin-bottom: 0.5rem; color: #667eea;">🏗️ 3ds Max</h4>
+                <p style="font-size: 0.9rem; color: rgba(255,255,255,0.8);">
+                  Professional 3D modeling and animation software for architectural visualization.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div style="text-align: center; margin-top: 3rem;">
+          <a href="projects.html" class="btn btn-secondary" style="margin: 0.5rem;">Back to All Projects</a>
+          <a href="contact.html" class="btn btn-primary" style="margin: 0.5rem;">Request 3D Work</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2024 Kalvin. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

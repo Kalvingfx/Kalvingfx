@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Contact - Kalvin's Portfolio</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Animated Background -->
+  <div class="bg-animation">
+    <div class="floating-shapes"></div>
+  </div>
+
+  <!-- Navigation -->
+  <header class="header">
+    <nav class="nav">
+      <div class="nav-brand" style="display: flex; align-items: center; gap: 0.75rem;">
+          <img src="asset/LOGO/kalvin graphics logo.png" alt="Kalvin Graphics" style="height: 40px; width: auto;">
+          <span style="font-size: 1.5rem; font-weight: 700; background: linear-gradient(45deg, var(--accent-color), var(--primary-color)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">KALVIN GRAPHICS</span>
+        </div>
+      <ul class="nav-menu">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="projects.html" class="nav-link">Projects</a></li>
+        <li><a href="contact.html" class="nav-link active">Contact</a></li>
+      </ul>
+      <div class="nav-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="contact" style="padding: 8rem 0 4rem;">
+      <div class="container">
+        <div class="section-header">
+          <h1 class="section-title">Get In Touch</h1>
+          <p class="section-subtitle">Let's create something amazing together</p>
+        </div>
+        
+        <div class="contact-content glass-card" style="text-align: center;">
+          <h3 style="margin-bottom: 1.5rem; font-size: 2rem; background: linear-gradient(45deg, #06b6d4, #0891b2); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">Let's Connect</h3>
+          
+          <p style="font-size: 1.1rem; color: rgba(255,255,255,0.8); margin-bottom: 2rem; max-width: 600px; margin-left: auto; margin-right: auto;">
+            I'm always interested in hearing about new projects and creative opportunities. Whether you have a specific project in mind, 
+            want to collaborate on something exciting, or just want to chat about design and technology, I'd love to hear from you!
+          </p>
+
+          <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem; margin-bottom: 3rem;">
+            <div style="padding: 2rem; background: rgba(255,255,255,0.05); border-radius: 16px; text-align: center;">
+              <div style="font-size: 3rem; margin-bottom: 1rem;">📧</div>
+              <h4 style="margin-bottom: 0.5rem; color: #06b6d4;">Email</h4>
+              <p style="color: rgba(255,255,255,0.8); margin-bottom: 1rem;">
+                The best way to reach me for project inquiries and collaborations
+              </p>
+              <a href="mailto:kalabfantahun21@gmail.com" class="contact-link" style="color: #0891b2; text-decoration: none; font-weight: 500;">
+                kalabfantahun21@gmail.com
+              </a>
+            </div>
+
+            <div style="padding: 2rem; background: rgba(255,255,255,0.05); border-radius: 16px; text-align: center;">
+              <div style="font-size: 3rem; margin-bottom: 1rem;">💼</div>
+              <h4 style="margin-bottom: 0.5rem; color: #06b6d4;">LinkedIn</h4>
+              <p style="color: rgba(255,255,255,0.8); margin-bottom: 1rem;">
+                Connect with me professionally and see my work experience
+              </p>
+              <a href="https://linkedin.com/in/kalvin" target="_blank" class="contact-link" style="color: #0891b2; text-decoration: none; font-weight: 500;">
+                linkedin.com/in/kalvin
+              </a>
+            </div>
+
+            <div style="padding: 2rem; background: rgba(255,255,255,0.05); border-radius: 16px; text-align: center;">
+              <div style="font-size: 3rem; margin-bottom: 1rem;">🎨</div>
+              <h4 style="margin-bottom: 0.5rem; color: #06b6d4;">Behance</h4>
+              <p style="color: rgba(255,255,255,0.8); margin-bottom: 1rem;">
+                View my complete portfolio of design work and creative projects
+              </p>
+              <a href="https://behance.net/kalvin" target="_blank" class="contact-link" style="color: #0891b2; text-decoration: none; font-weight: 500;">
+                behance.net/kalvin
+              </a>
+            </div>
+
+            <div style="padding: 2rem; background: rgba(255,255,255,0.05); border-radius: 16px; text-align: center;">
+              <div style="font-size: 3rem; margin-bottom: 1rem;">🐙</div>
+              <h4 style="margin-bottom: 0.5rem; color: #06b6d4;">GitHub</h4>
+              <p style="color: rgba(255,255,255,0.8); margin-bottom: 1rem;">
+                Check out my code projects and open source contributions
+              </p>
+              <a href="https://github.com/kalvin" target="_blank" class="contact-link" style="color: #0891b2; text-decoration: none; font-weight: 500;">
+                github.com/kalvin
+              </a>
+            </div>
+          </div>
+
+          <!-- Contact Form -->
+          <div style="max-width: 600px; margin: 0 auto 3rem;">
+            <h3 style="margin-bottom: 1.5rem; color: #06b6d4;">Send Me a Message</h3>
+            <form style="display: flex; flex-direction: column; gap: 1.5rem;">
+              <div style="text-align: left;">
+                <label style="display: block; margin-bottom: 0.5rem; color: rgba(255,255,255,0.9); font-weight: 500;">Name</label>
+                <input type="text" placeholder="Your Name" style="width: 100%; padding: 1rem; background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.2); border-radius: 8px; color: white; font-size: 1rem;">
+              </div>
+              
+              <div style="text-align: left;">
+                <label style="display: block; margin-bottom: 0.5rem; color: rgba(255,255,255,0.9); font-weight: 500;">Email</label>
+                <input type="email" placeholder="your.email@example.com" style="width: 100%; padding: 1rem; background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.2); border-radius: 8px; color: white; font-size: 1rem;">
+              </div>
+              
+              <div style="text-align: left;">
+                <label style="display: block; margin-bottom: 0.5rem; color: rgba(255,255,255,0.9); font-weight: 500;">Project Type</label>
+                <select style="width: 100%; padding: 1rem; background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.2); border-radius: 8px; color: white; font-size: 1rem;">
+                  <option value="">Select a project type</option>
+                  <option value="web-design">Web Design</option>
+                  <option value="3d-modeling">3D Modeling</option>
+                  <option value="branding">Branding & Identity</option>
+                  <option value="ui-ux">UI/UX Design</option>
+                  <option value="illustration">Illustration</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
+              
+              <div style="text-align: left;">
+                <label style="display: block; margin-bottom: 0.5rem; color: rgba(255,255,255,0.9); font-weight: 500;">Message</label>
+                <textarea placeholder="Tell me about your project..." rows="5" style="width: 100%; padding: 1rem; background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.2); border-radius: 8px; color: white; font-size: 1rem; resize: vertical;"></textarea>
+              </div>
+              
+              <button type="submit" class="btn btn-primary" style="margin: 1rem auto; padding: 1rem 2rem;">
+                Send Message
+              </button>
+            </form>
+          </div>
+
+          <!-- Services Section -->
+          <div style="margin-top: 3rem;">
+            <h3 style="margin-bottom: 2rem; color: #06b6d4;">Services I Offer</h3>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1.5rem;">
+              <div style="padding: 1.5rem; background: rgba(255,255,255,0.05); border-radius: 12px;">
+                <h4 style="margin-bottom: 0.5rem; color: #0891b2;">🎨 Visual Design</h4>
+                <p style="font-size: 0.9rem; color: rgba(255,255,255,0.8);">
+                  UI/UX design, branding, and visual identity creation
+                </p>
+              </div>
+              
+              <div style="padding: 1.5rem; background: rgba(255,255,255,0.05); border-radius: 12px;">
+                <h4 style="margin-bottom: 0.5rem; color: #0891b2;">🎭 3D Artistry</h4>
+                <p style="font-size: 0.9rem; color: rgba(255,255,255,0.8);">
+                  3D modeling, rendering, and animation services
+                </p>
+              </div>
+              
+              <div style="padding: 1.5rem; background: rgba(255,255,255,0.05); border-radius: 12px;">
+                <h4 style="margin-bottom: 0.5rem; color: #0891b2;">💻 Web Development</h4>
+                <p style="font-size: 0.9rem; color: rgba(255,255,255,0.8);">
+                  Custom websites, web applications, and interactive experiences
+                </p>
+              </div>
+              
+              <div style="padding: 1.5rem; background: rgba(255,255,255,0.05); border-radius: 12px;">
+                <h4 style="margin-bottom: 0.5rem; color: #0891b2;">🎯 Consultation</h4>
+                <p style="font-size: 0.9rem; color: rgba(255,255,255,0.8);">
+                  Design strategy, creative direction, and project consultation
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Response Time Info -->
+          <div style="margin-top: 3rem; padding: 2rem; background: rgba(102,126,234,0.1); border-radius: 12px; border: 1px solid rgba(102,126,234,0.3);">
+            <h4 style="margin-bottom: 1rem; color: #0891b2;">📬 Response Times</h4>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; text-align: left;">
+              <div>
+                <strong style="color: #06b6d4;">Email:</strong>
+                <p style="font-size: 0.9rem; color: rgba(255,255,255,0.8); margin: 0.25rem 0;">Within 24-48 hours</p>
+              </div>
+              <div>
+                <strong style="color: #06b6d4;">Project Inquiries:</strong>
+                <p style="font-size: 0.9rem; color: rgba(255,255,255,0.8); margin: 0.25rem 0;">Within 2-3 business days</p>
+              </div>
+              <div>
+                <strong style="color: #06b6d4;">Collaboration:</strong>
+                <p style="font-size: 0.9rem; color: rgba(255,255,255,0.8); margin: 0.25rem 0;">Flexible scheduling available</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Social Links -->
+          <div style="margin-top: 3rem;">
+            <h4 style="margin-bottom: 1.5rem; color: #06b6d4;">Follow My Creative Journey</h4>
+            <div style="display: flex; justify-content: center; gap: 1rem; flex-wrap: wrap;">
+              <a href="https://instagram.com/kalvin" target="_blank" class="btn btn-secondary" style="padding: 0.75rem 1.5rem; font-size: 0.9rem;">
+                📷 Instagram
+              </a>
+              <a href="https://twitter.com/kalvin" target="_blank" class="btn btn-secondary" style="padding: 0.75rem 1.5rem; font-size: 0.9rem;">
+                🐦 Twitter
+              </a>
+              <a href="https://dribbble.com/kalvin" target="_blank" class="btn btn-secondary" style="padding: 0.75rem 1.5rem; font-size: 0.9rem;">
+                🏀 Dribbble
+              </a>
+              <a href="https://artstation.com/kalvin" target="_blank" class="btn btn-secondary" style="padding: 0.75rem 1.5rem; font-size: 0.9rem;">
+                🎨 ArtStation
+              </a>
+            </div>
+          </div>
+
+          <div style="text-align: center; margin-top: 3rem;">
+            <a href="projects.html" class="btn btn-secondary" style="margin: 0.5rem;">View My Work</a>
+            <a href="about.html" class="btn btn-secondary" style="margin: 0.5rem;">About Me</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2024 Kalvin. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

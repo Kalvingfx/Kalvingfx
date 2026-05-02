@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kalvin - Visual Designer & 3D Artist Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Animated Background -->
+  <div class="bg-animation">
+    <div class="floating-shapes"></div> 
+  </div>
+
+  <!-- Navigation -->
+  <header class="header">
+    <nav class="nav">
+      <div class="nav-brand" style="display: flex; align-items: center; gap: 0.75rem;">
+          <img src="asset/LOGO/kalvin graphics logo.png" alt="Kalvin Graphics" style="height: 40px; width: auto;">
+          <span style="font-size: 1.5rem; font-weight: 700; background: linear-gradient(45deg, var(--accent-color), var(--primary-color)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">KALVIN GRAPHICS</span>
+        </div>
+      <ul class="nav-menu">
+        <li><a href="index.html" class="nav-link active">Home</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="projects.html" class="nav-link">Projects</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="nav-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="hero-content glass-card">
+        <div class="hero-image-wrapper">
+          <img src="asset/profile.jpj.jpg" alt="Kalvin - Visual Designer" class="hero-image">
+          <div class="image-glow"></div>
+        </div>
+        <div class="hero-text">
+          <h1 class="hero-title">
+            <span class="gradient-text" style="background: linear-gradient(to right, #0891b2, #0891b2); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Kalvin</span>
+          </h1>
+          <p class="hero-subtitle">Visual Designer & 3D Artist</p>
+          <p class="hero-description">
+            Creating stunning visual experiences through innovative design and cutting-edge 3D artistry
+          </p>
+          <div class="hero-actions">
+            <a href="projects.html" class="btn btn-primary" style="background-color: #0891b2; color: #fff;">View Projects</a>
+            <a href="contact.html" class="btn btn-secondary" style="background-color: #0891b2; color: #fff;">Get In Touch</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">About Me</h2>
+          <p class="section-subtitle">Passionate about bringing creative visions to life</p>
+        </div>
+        <div class="about-content glass-card">
+          <div class="about-text">
+            <p>I'm a creative professional specializing in visual design and 3D artistry. With a keen eye for detail and a passion for innovation, I transform ideas into compelling visual narratives that captivate and inspire.</p>
+            <div class="about-stats">
+              <div class="stat">
+                <span class="stat-number">5+</span>
+                <span class="stat-label">Years Experience</span>
+              </div>
+              <div class="stat">
+                <span class="stat-number">50+</span>
+                <span class="stat-label">Projects Completed</span>
+              </div>
+              <div class="stat">
+                <span class="stat-number">100%</span>
+                <span class="stat-label">Client Satisfaction</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Featured Projects</h2>
+          <p class="section-subtitle">Recent work showcasing design and 3D artistry</p>
+        </div>
+        <div class="projects-grid">
+          <div class="project-card glass-card">
+            <div class="project-image-wrapper">
+              <img src="asset/asset pics/hamelen 2.png" alt="Hamelen Project" class="project-image">
+              <div class="project-overlay">
+                <h3 class="project-title">Hamelen Edit</h3>
+                <p class="project-category">Digital Art</p>
+              </div>
+            </div>
+          </div>
+          <div class="project-card glass-card">
+            <div class="project-image-wrapper">
+              <img src="asset/asset pics/pixel.jpg" alt="Pixel Project" class="project-image">
+              <div class="project-overlay">
+                <h3 class="project-title">Pixel Art</h3>
+                <p class="project-category">Illustration</p>
+              </div>
+            </div>
+          </div>
+          <div class="project-card glass-card">
+            <div class="project-image-wrapper">
+              <img src="asset/asset pics/solomon_tigab.jpg" alt="Solomon Project" class="project-image">
+              <div class="project-overlay">
+                <h3 class="project-title">Solomon Illustration</h3>
+                <p class="project-category">Character Design</p>
+              </div>
+            </div>
+          </div>
+          <div class="project-card glass-card">
+            <div class="project-image-wrapper">
+              <img src="asset/asset pics/sefato.jpg" alt="Sefato Project" class="project-image">
+              <div class="project-overlay">
+                <h3 class="project-title">Printing Press Design</h3>
+                <p class="project-category">Graphic Design</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Browse by Category Section -->
+    <section class="category-links" style="padding: 4rem 0;">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Browse by Category</h2>
+          <p class="section-subtitle">Explore specialized work in different creative categories</p>
+        </div>
+        
+        <div class="glass-card" style="padding: 2rem;">
+          <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem;">
+            <div style="text-align: center; padding: 2rem; background: rgba(255,255,255,0.05); border-radius: 16px; transition: all 0.3s ease; cursor: pointer;" onmouseover="this.style.transform='translateY(-5px)'; this.style.background='rgba(255,255,255,0.08)'" onmouseout="this.style.transform='translateY(0)'; this.style.background='rgba(255,255,255,0.05)'">
+              <div style="font-size: 3rem; margin-bottom: 1rem;">🎨</div>
+              <h3 style="margin-bottom: 1rem; color: #0891b2;">Logo Works</h3>
+              <p style="color: rgba(255,255,255,0.8); margin-bottom: 1.5rem;">
+                Professional logo designs and brand identity projects for various industries.
+              </p>
+              <a href="logo-works.html" class="btn btn-primary" style="background-color: #0891b2; color: #fff;">View Logo Works</a>
+            </div>
+            
+            <div style="text-align: center; padding: 2rem; background: rgba(255,255,255,0.05); border-radius: 16px; transition: all 0.3s ease; cursor: pointer;" onmouseover="this.style.transform='translateY(-5px)'; this.style.background='rgba(255,255,255,0.08)'" onmouseout="this.style.transform='translateY(0)'; this.style.background='rgba(255,255,255,0.05)'">
+              <div style="font-size: 3rem; margin-bottom: 1rem;">📸</div>
+              <h3 style="margin-bottom: 1rem; color: #0891b2;">Photo Edits</h3>
+              <p style="color: rgba(255,255,255,0.8); margin-bottom: 1.5rem;">
+                Professional photo editing, retouching, and enhancement services.
+              </p>
+              <a href="photo-edits.html" class="btn btn-primary" style="background-color: #0891b2; color: #fff;">View Photo Edits</a>
+            </div>
+            
+            <div style="text-align: center; padding: 2rem; background: rgba(255,255,255,0.05); border-radius: 16px; transition: all 0.3s ease; cursor: pointer;" onmouseover="this.style.transform='translateY(-5px)'; this.style.background='rgba(255,255,255,0.08)'" onmouseout="this.style.transform='translateY(0)'; this.style.background='rgba(255,255,255,0.05)'">
+              <div style="font-size: 3rem; margin-bottom: 1rem;">🖼️</div>
+              <h3 style="margin-bottom: 1rem; color: #0891b2;">Banner Designs</h3>
+              <p style="color: rgba(255,255,255,0.8); margin-bottom: 1.5rem;">
+                Eye-catching banner designs for websites, social media, and marketing campaigns.
+              </p>
+              <a href="banner-designs.html" class="btn btn-primary" style="background-color: #0891b2; color: #fff;">View Banner Designs</a>
+            </div>
+            
+            <div style="text-align: center; padding: 2rem; background: rgba(255,255,255,0.05); border-radius: 16px; transition: all 0.3s ease; cursor: pointer;" onmouseover="this.style.transform='translateY(-5px)'; this.style.background='rgba(255,255,255,0.08)'" onmouseout="this.style.transform='translateY(0)'; this.style.background='rgba(255,255,255,0.05)'">
+              <div style="font-size: 3rem; margin-bottom: 1rem;">🎭</div>
+              <h3 style="margin-bottom: 1rem; color: #0891b2;">3D Works</h3>
+              <p style="color: rgba(255,255,255,0.8); margin-bottom: 1.5rem;">
+                Stunning 3D models, animations, and visualizations for various applications.
+              </p>
+              <a href="3d-works.html" class="btn btn-primary" style="background-color: #0891b2; color: #fff;">View 3D Works</a>
+            </div>
+          </div>
+        </div>
+        
+        <div style="text-align: center; margin-top: 2rem;">
+          <a href="projects.html" class="btn btn-secondary" style="background-color: #0891b2; color: #fff;">View All Projects</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Skills & Expertise</h2>
+          <p class="section-subtitle">Technical and creative competencies</p>
+        </div>
+        <div class="skills-content glass-card">
+          <div class="skills-grid">
+            <div class="skill-item">
+              <div class="skill-header">
+                <span class="skill-name">Visual Design</span>
+                <span class="skill-percentage">95%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-progress" style="width: 95%; background-color: #0891b2;"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-header">
+                <span class="skill-name">3D Modeling</span>
+                <span class="skill-percentage">90%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-progress" style="width: 90%; background-color: #0891b2;"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-header">
+                <span class="skill-name">Digital Illustration</span>
+                <span class="skill-percentage">85%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-progress" style="width: 85%; background-color: #0891b2;"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-header">
+                <span class="skill-name">Brand Design</span>
+                <span class="skill-percentage">88%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-progress" style="width: 88%; background-color: #0891b2;"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Get In Touch</h2>
+          <p class="section-subtitle">Let's create something amazing together</p>
+        </div>
+        <div class="contact-content glass-card">
+          <div class="contact-info">
+            <h3>Let's Connect</h3>
+            <p>I'm always interested in hearing about new projects and creative opportunities.</p>
+            <div class="contact-methods">
+              <div class="contact-method">
+                <span class="contact-icon">📧</span>
+                <a href="mailto:hello@kalvin.design" class="contact-link">hello@kalvin.design</a>
+              </div>
+              <div class="contact-method">
+                <span class="contact-icon">💼</span>
+                <a href="#" class="contact-link">LinkedIn</a>
+              </div>
+              <div class="contact-method">
+                <span class="contact-icon">🎨</span>
+                <a href="#" class="contact-link">Behance</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2024 Kalvin. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Projects - Kalvin's Portfolio</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Animated Background -->
+  <div class="bg-animation">
+    <div class="floating-shapes"></div>
+  </div>
+
+  <!-- Navigation -->
+  <header class="header">
+    <nav class="nav">
+      <div class="nav-brand" style="display: flex; align-items: center; gap: 0.75rem;">
+          <img src="asset/LOGO/kalvin graphics logo.png" alt="Kalvin Graphics" style="height: 40px; width: auto;">
+          <span style="font-size: 1.5rem; font-weight: 700; background: linear-gradient(45deg, var(--accent-color), var(--primary-color)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">KALVIN GRAPHICS</span>
+        </div>
+      <ul class="nav-menu">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="projects.html" class="nav-link active">Projects</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="nav-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="projects" style="padding: 8rem 0 4rem;">
+      <div class="container">
+        <div class="section-header">
+          <h1 class="section-title">Featured Projects</h1>
+          <p class="section-subtitle">A collection of my creative work showcasing design and 3D artistry</p>
+        </div>
+        
+        <!-- Category Filter Buttons -->
+        <div style="text-align: center; margin-bottom: 3rem;">
+          <button class="filter-btn active" data-category="all" style="margin: 0.5rem; padding: 0.75rem 1.5rem; background: var(--primary-color); color: white; border: none; border-radius: 25px; cursor: pointer; font-weight: 500; transition: all 0.3s ease;">All Projects</button>
+          <button class="filter-btn" data-category="digital-art" style="margin: 0.5rem; padding: 0.75rem 1.5rem; background: rgba(255,255,255,0.1); color: white; border: 1px solid rgba(255,255,255,0.2); border-radius: 25px; cursor: pointer; font-weight: 500; transition: all 0.3s ease;">Digital Art</button>
+          <button class="filter-btn" data-category="character-design" style="margin: 0.5rem; padding: 0.75rem 1.5rem; background: rgba(255,255,255,0.1); color: white; border: 1px solid rgba(255,255,255,0.2); border-radius: 25px; cursor: pointer; font-weight: 500; transition: all 0.3s ease;">Character Design</button>
+          <button class="filter-btn" data-category="branding" style="margin: 0.5rem; padding: 0.75rem 1.5rem; background: rgba(255,255,255,0.1); color: white; border: 1px solid rgba(255,255,255,0.2); border-radius: 25px; cursor: pointer; font-weight: 500; transition: all 0.3s ease;">Branding</button>
+          <button class="filter-btn" data-category="pixel-art" style="margin: 0.5rem; padding: 0.75rem 1.5rem; background: rgba(255,255,255,0.1); color: white; border: 1px solid rgba(255,255,255,0.2); border-radius: 25px; cursor: pointer; font-weight: 500; transition: all 0.3s ease;">Pixel Art</button>
+        </div>
+
+        <div class="projects-grid">
+          <div class="project-card glass-card" data-category="digital-art character-design">
+            <div class="project-image-wrapper" onclick="filterProjects('digital-art')">
+              <img src="asset/asset pics/hamelen 2.png" alt="Hamelen Project" class="project-image" style="cursor: pointer;">
+              <div class="project-overlay">
+                <h3 class="project-title">Hamelen Digital Art</h3>
+                <p class="project-category">Digital Art & Illustration</p>
+                <div style="margin-top: 0.5rem; font-size: 0.8rem; opacity: 0.9;">Click for similar works →</div>
+              </div>
+            </div>
+            <div style="padding: 1.5rem;">
+              <h4 style="margin-bottom: 0.5rem; color: #0891b2;">Hamelen Digital Art</h4>
+              <p style="color: rgba(255,255,255,0.8); font-size: 0.9rem; margin-bottom: 1rem;">
+                A stunning digital art piece featuring the character Hamelen with intricate details and vibrant colors. 
+                This project showcases advanced digital illustration techniques and character design skills.
+              </p>
+              <div style="display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1rem;">
+                <span class="project-tag" data-tag="digital-art" style="padding: 0.25rem 0.75rem; background: rgba(8,145,178,0.2); border-radius: 20px; font-size: 0.8rem; cursor: pointer; transition: all 0.3s ease;">Digital Art</span>
+                <span class="project-tag" data-tag="character-design" style="padding: 0.25rem 0.75rem; background: rgba(6,182,212,0.2); border-radius: 20px; font-size: 0.8rem; cursor: pointer; transition: all 0.3s ease;">Character Design</span>
+                <span class="project-tag" data-tag="digital-art" style="padding: 0.25rem 0.75rem; background: rgba(15,23,42,0.2); border-radius: 20px; font-size: 0.8rem; cursor: pointer; transition: all 0.3s ease;">Illustration</span>
+              </div>
+              <p style="font-size: 0.85rem; opacity: 0.7;">Created with Photoshop, Illustrator</p>
+            </div>
+          </div>
+
+          <div class="project-card glass-card" data-category="pixel-art animation">
+            <div class="project-image-wrapper" onclick="filterProjects('pixel-art')">
+              <img src="asset/asset pics/pixel.jpg" alt="Pixel Project" class="project-image" style="cursor: pointer;">
+              <div class="project-overlay">
+                <h3 class="project-title">Pixel Art Collection</h3>
+                <p class="project-category">Pixel Art & Animation</p>
+                <div style="margin-top: 0.5rem; font-size: 0.8rem; opacity: 0.9;">Click for similar works →</div>
+              </div>
+            </div>
+            <div style="padding: 1.5rem;">
+              <h4 style="margin-bottom: 0.5rem; color: #0891b2;">Pixel Art Collection</h4>
+              <p style="color: rgba(255,255,255,0.8); font-size: 0.9rem; margin-bottom: 1rem;">
+                A nostalgic pixel art series combining retro gaming aesthetics with modern design principles. 
+                Each piece tells a unique story through carefully crafted pixel details and color palettes.
+              </p>
+              <div style="display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1rem;">
+                <span class="project-tag" data-tag="pixel-art" style="padding: 0.25rem 0.75rem; background: rgba(8,145,178,0.2); border-radius: 20px; font-size: 0.8rem; cursor: pointer; transition: all 0.3s ease;">Pixel Art</span>
+                <span class="project-tag" data-tag="pixel-art" style="padding: 0.25rem 0.75rem; background: rgba(6,182,212,0.2); border-radius: 20px; font-size: 0.8rem; cursor: pointer; transition: all 0.3s ease;">Animation</span>
+                <span class="project-tag" data-tag="pixel-art" style="padding: 0.25rem 0.75rem; background: rgba(15,23,42,0.2); border-radius: 20px; font-size: 0.8rem; cursor: pointer; transition: all 0.3s ease;">Retro Design</span>
+              </div>
+              <p style="font-size: 0.85rem; opacity: 0.7;">Created with Aseprite, Photoshop</p>
+            </div>
+          </div>
+
+          <div class="project-card glass-card" data-category="character-design portrait">
+            <div class="project-image-wrapper" onclick="filterProjects('character-design')">
+              <img src="asset/asset pics/solomon_tigab.jpg" alt="Solomon Project" class="project-image" style="cursor: pointer;">
+              <div class="project-overlay">
+                <h3 class="project-title">Solomon Portrait</h3>
+                <p class="project-category">Character Illustration</p>
+                <div style="margin-top: 0.5rem; font-size: 0.8rem; opacity: 0.9;">Click for similar works →</div>
+              </div>
+            </div>
+            <div style="padding: 1.5rem;">
+              <h4 style="margin-bottom: 0.5rem; color: #0891b2;">Solomon Portrait</h4>
+              <p style="color: rgba(255,255,255,0.8); font-size: 0.9rem; margin-bottom: 1rem;">
+                An intimate character portrait of Solomon Tigabe, capturing personality and emotion through 
+                expressive linework and thoughtful color choices. This piece demonstrates portrait illustration expertise.
+              </p>
+              <div style="display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1rem;">
+                <span class="project-tag" data-tag="character-design" style="padding: 0.25rem 0.75rem; background: rgba(8,145,178,0.2); border-radius: 20px; font-size: 0.8rem; cursor: pointer; transition: all 0.3s ease;">Portrait</span>
+                <span class="project-tag" data-tag="character-design" style="padding: 0.25rem 0.75rem; background: rgba(6,182,212,0.2); border-radius: 20px; font-size: 0.8rem; cursor: pointer; transition: all 0.3s ease;">Character Art</span>
+                <span class="project-tag" data-tag="character-design" style="padding: 0.25rem 0.75rem; background: rgba(15,23,42,0.2); border-radius: 20px; font-size: 0.8rem; cursor: pointer; transition: all 0.3s ease;">Digital Painting</span>
+              </div>
+              <p style="font-size: 0.85rem; opacity: 0.7;">Created with Procreate, Photoshop</p>
+            </div>
+          </div>
+
+          <div class="project-card glass-card" data-category="branding graphic-design">
+            <div class="project-image-wrapper" onclick="filterProjects('branding')">
+              <img src="asset/asset pics/sefato.jpg" alt="Sefato Project" class="project-image" style="cursor: pointer;">
+              <div class="project-overlay">
+                <h3 class="project-title">Printing Press Design</h3>
+                <p class="project-category">Graphic Design & Branding</p>
+                <div style="margin-top: 0.5rem; font-size: 0.8rem; opacity: 0.9;">Click for similar works →</div>
+              </div>
+            </div>
+            <div style="padding: 1.5rem;">
+              <h4 style="margin-bottom: 0.5rem; color: #0891b2;">Printing Press Design</h4>
+              <p style="color: rgba(255,255,255,0.8); font-size: 0.9rem; margin-bottom: 1rem;">
+                A modern shirt design for a printing press company, blending traditional typography with 
+                contemporary design elements. This project showcases brand identity and apparel design skills.
+              </p>
+              <div style="display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1rem;">
+                <span class="project-tag" data-tag="branding" style="padding: 0.25rem 0.75rem; background: rgba(8,145,178,0.2); border-radius: 20px; font-size: 0.8rem; cursor: pointer; transition: all 0.3s ease;">Graphic Design</span>
+                <span class="project-tag" data-tag="branding" style="padding: 0.25rem 0.75rem; background: rgba(6,182,212,0.2); border-radius: 20px; font-size: 0.8rem; cursor: pointer; transition: all 0.3s ease;">Branding</span>
+                <span class="project-tag" data-tag="branding" style="padding: 0.25rem 0.75rem; background: rgba(15,23,42,0.2); border-radius: 20px; font-size: 0.8rem; cursor: pointer; transition: all 0.3s ease;">Apparel Design</span>
+              </div>
+              <p style="font-size: 0.85rem; opacity: 0.7;">Created with Illustrator, Photoshop</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Additional Projects Gallery (Hidden by default) -->
+        <div id="additional-projects" style="display: none; margin-top: 4rem;">
+          <div class="section-header">
+            <h2 class="section-title" id="category-title">Similar Works</h2>
+            <p class="section-subtitle" id="category-subtitle">More projects in this category</p>
+          </div>
+          
+          <div class="glass-card" style="padding: 2rem;">
+            <div id="category-projects-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem;">
+              <!-- Dynamic content will be loaded here -->
+            </div>
+          </div>
+        </div>
+
+        <!-- Category Works Section -->
+        <div style="margin-top: 4rem;">
+          <div class="section-header">
+            <h2 class="section-title">Browse by Category</h2>
+            <p class="section-subtitle">Explore specialized works in different creative categories</p>
+          </div>
+          
+          <div class="glass-card" style="padding: 2rem;">
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem;">
+              <div style="text-align: center; padding: 2rem; background: rgba(255,255,255,0.05); border-radius: 16px; transition: all 0.3s ease; cursor: pointer;" onmouseover="this.style.transform='translateY(-5px)'; this.style.background='rgba(255,255,255,0.08)'" onmouseout="this.style.transform='translateY(0)'; this.style.background='rgba(255,255,255,0.05)'">
+                <div style="font-size: 3rem; margin-bottom: 1rem;">🎨</div>
+                <h3 style="margin-bottom: 1rem; color: #0891b2;">Logo Works</h3>
+                <p style="color: rgba(255,255,255,0.8); margin-bottom: 1.5rem;">
+                  Professional logo designs and brand identity projects for various industries.
+                </p>
+                <a href="logo-works.html" class="btn btn-primary">View Logo Works</a>
+              </div>
+              
+              <div style="text-align: center; padding: 2rem; background: rgba(255,255,255,0.05); border-radius: 16px; transition: all 0.3s ease; cursor: pointer;" onmouseover="this.style.transform='translateY(-5px)'; this.style.background='rgba(255,255,255,0.08)'" onmouseout="this.style.transform='translateY(0)'; this.style.background='rgba(255,255,255,0.05)'">
+                <div style="font-size: 3rem; margin-bottom: 1rem;">📸</div>
+                <h3 style="margin-bottom: 1rem; color: #0891b2;">Photo Edits</h3>
+                <p style="color: rgba(255,255,255,0.8); margin-bottom: 1.5rem;">
+                  Professional photo editing, retouching, and enhancement services.
+                </p>
+                <a href="photo-edits.html" class="btn btn-primary">View Photo Edits</a>
+              </div>
+              
+              <div style="text-align: center; padding: 2rem; background: rgba(255,255,255,0.05); border-radius: 16px; transition: all 0.3s ease; cursor: pointer;" onmouseover="this.style.transform='translateY(-5px)'; this.style.background='rgba(255,255,255,0.08)'" onmouseout="this.style.transform='translateY(0)'; this.style.background='rgba(255,255,255,0.05)'">
+                <div style="font-size: 3rem; margin-bottom: 1rem;">🖼️</div>
+                <h3 style="margin-bottom: 1rem; color: #0891b2;">Banner Designs</h3>
+                <p style="color: rgba(255,255,255,0.8); margin-bottom: 1.5rem;">
+                  Eye-catching banner designs for websites, social media, and marketing campaigns.
+                </p>
+                <a href="banner-designs.html" class="btn btn-primary">View Banner Designs</a>
+              </div>
+              
+              <div style="text-align: center; padding: 2rem; background: rgba(255,255,255,0.05); border-radius: 16px; transition: all 0.3s ease; cursor: pointer;" onmouseover="this.style.transform='translateY(-5px)'; this.style.background='rgba(255,255,255,0.08)'" onmouseout="this.style.transform='translateY(0)'; this.style.background='rgba(255,255,255,0.05)'">
+                <div style="font-size: 3rem; margin-bottom: 1rem;">🎭</div>
+                <h3 style="margin-bottom: 1rem; color: #0891b2;">3D Works</h3>
+                <p style="color: rgba(255,255,255,0.8); margin-bottom: 1.5rem;">
+                  Stunning 3D models, animations, and visualizations for various applications.
+                </p>
+                <a href="3d-works.html" class="btn btn-primary">View 3D Works</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Additional Projects Section -->
+        <div style="margin-top: 4rem;">
+          <div class="section-header">
+            <h2 class="section-title">More Creative Work</h2>
+            <p class="section-subtitle">Additional projects showcasing diverse skills and techniques</p>
+          </div>
+          
+          <div class="glass-card" style="padding: 2rem;">
+            <h3 style="margin-bottom: 1.5rem; color: #0891b2;">Web Development & Design Projects</h3>
+            
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem;">
+              <div style="padding: 1.5rem; background: rgba(255,255,255,0.05); border-radius: 12px;">
+                <h4 style="margin-bottom: 0.5rem; color: #0891b2;">Modern Portfolio Website</h4>
+                <p style="color: rgba(255,255,255,0.8); font-size: 0.9rem; margin-bottom: 1rem;">
+                  This very portfolio! Designed with cutting-edge glassmorphism effects, smooth animations, 
+                  and responsive design. Built with modern HTML5, CSS3, and vanilla JavaScript.
+                </p>
+                <div style="display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1rem;">
+                  <span style="padding: 0.25rem 0.75rem; background: rgba(6,182,212,0.2); border-radius: 20px; font-size: 0.8rem;">HTML5</span>
+                  <span style="padding: 0.25rem 0.75rem; background: rgba(8,145,178,0.2); border-radius: 20px; font-size: 0.8rem;">CSS3</span>
+                  <span style="padding: 0.25rem 0.75rem; background: rgba(15,23,42,0.2); border-radius: 20px; font-size: 0.8rem;">JavaScript</span>
+                  <span style="padding: 0.25rem 0.75rem; background: rgba(8,145,178,0.2); border-radius: 20px; font-size: 0.8rem;">Glassmorphism</span>
+                </div>
+                <p style="font-size: 0.85rem; opacity: 0.7;">Completed: 2024</p>
+              </div>
+
+              <div style="padding: 1.5rem; background: rgba(255,255,255,0.05); border-radius: 12px;">
+                <h4 style="margin-bottom: 0.5rem; color: #0891b2;">Task Manager App</h4>
+                <p style="color: rgba(255,255,255,0.8); font-size: 0.9rem; margin-bottom: 1rem;">
+                  A React-based productivity application for organizing tasks, setting reminders, and tracking progress. 
+                  Features drag-and-drop functionality and real-time updates.
+                </p>
+                <div style="display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1rem;">
+                  <span style="padding: 0.25rem 0.75rem; background: rgba(6,182,212,0.2); border-radius: 20px; font-size: 0.8rem;">React</span>
+                  <span style="padding: 0.25rem 0.75rem; background: rgba(8,145,178,0.2); border-radius: 20px; font-size: 0.8rem;">Redux</span>
+                  <span style="padding: 0.25rem 0.75rem; background: rgba(15,23,42,0.2); border-radius: 20px; font-size: 0.8rem;">Node.js</span>
+                  <span style="padding: 0.25rem 0.75rem; background: rgba(8,145,178,0.2); border-radius: 20px; font-size: 0.8rem;">MongoDB</span>
+                </div>
+                <p style="font-size: 0.85rem; opacity: 0.7;">Completed: 2023</p>
+              </div>
+
+              <div style="padding: 1.5rem; background: rgba(255,255,255,0.05); border-radius: 12px;">
+                <h4 style="margin-bottom: 0.5rem; color: #0891b2;">Design System Library</h4>
+                <p style="color: rgba(255,255,255,0.8); font-size: 0.9rem; margin-bottom: 1rem;">
+                  Custom UI component library for rapid prototyping and consistent design across projects. 
+                  Includes buttons, forms, cards, and layout components with extensive customization options.
+                </p>
+                <div style="display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1rem;">
+                  <span style="padding: 0.25rem 0.75rem; background: rgba(6,182,212,0.2); border-radius: 20px; font-size: 0.8rem;">CSS3</span>
+                  <span style="padding: 0.25rem 0.75rem; background: rgba(8,145,178,0.2); border-radius: 20px; font-size: 0.8rem;">Sass</span>
+                  <span style="padding: 0.25rem 0.75rem; background: rgba(15,23,42,0.2); border-radius: 20px; font-size: 0.8rem;">JavaScript</span>
+                  <span style="padding: 0.25rem 0.75rem; background: rgba(8,145,178,0.2); border-radius: 20px; font-size: 0.8rem;">Storybook</span>
+                </div>
+                <p style="font-size: 0.85rem; opacity: 0.7;">Completed: 2023</p>
+              </div>
+
+              <div style="padding: 1.5rem; background: rgba(255,255,255,0.05); border-radius: 12px;">
+                <h4 style="margin-bottom: 0.5rem; color: #0891b2;">3D Product Visualization</h4>
+                <p style="color: rgba(255,255,255,0.8); font-size: 0.9rem; margin-bottom: 1rem;">
+                  Interactive 3D product models for e-commerce platforms. Features realistic lighting, 
+                  materials, and smooth camera controls for enhanced user experience.
+                </p>
+                <div style="display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1rem;">
+                  <span style="padding: 0.25rem 0.75rem; background: rgba(6,182,212,0.2); border-radius: 20px; font-size: 0.8rem;">Blender</span>
+                  <span style="padding: 0.25rem 0.75rem; background: rgba(8,145,178,0.2); border-radius: 20px; font-size: 0.8rem;">Three.js</span>
+                  <span style="padding: 0.25rem 0.75rem; background: rgba(15,23,42,0.2); border-radius: 20px; font-size: 0.8rem;">WebGL</span>
+                  <span style="padding: 0.25rem 0.75rem; background: rgba(8,145,178,0.2); border-radius: 20px; font-size: 0.8rem;">React</span>
+                </div>
+                <p style="font-size: 0.85rem; opacity: 0.7;">Completed: 2024</p>
+              </div>
+
+              <div style="padding: 1.5rem; background: rgba(255,255,255,0.05); border-radius: 12px;">
+                <h4 style="margin-bottom: 0.5rem; color: #0891b2;">Brand Identity Package</h4>
+                <p style="color: rgba(255,255,255,0.8); font-size: 0.9rem; margin-bottom: 1rem;">
+                  Complete brand identity design including logo, color palette, typography, and marketing materials. 
+                  Created for a tech startup focusing on sustainable solutions.
+                </p>
+                <div style="display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1rem;">
+                  <span style="padding: 0.25rem 0.75rem; background: rgba(6,182,212,0.2); border-radius: 20px; font-size: 0.8rem;">Branding</span>
+                  <span style="padding: 0.25rem 0.75rem; background: rgba(8,145,178,0.2); border-radius: 20px; font-size: 0.8rem;">Logo Design</span>
+                  <span style="padding: 0.25rem 0.75rem; background: rgba(15,23,42,0.2); border-radius: 20px; font-size: 0.8rem;">Illustrator</span>
+                  <span style="padding: 0.25rem 0.75rem; background: rgba(8,145,178,0.2); border-radius: 20px; font-size: 0.8rem;">Print Design</span>
+                </div>
+                <p style="font-size: 0.85rem; opacity: 0.7;">Completed: 2023</p>
+              </div>
+
+              <div style="padding: 1.5rem; background: rgba(255,255,255,0.05); border-radius: 12px;">
+                <h4 style="margin-bottom: 0.5rem; color: #0891b2;">Mobile App UI Design</h4>
+                <p style="color: rgba(255,255,255,0.8); font-size: 0.9rem; margin-bottom: 1rem;">
+                  User interface design for a fitness tracking mobile application. Features clean layouts, 
+                  intuitive navigation, and engaging visual elements to motivate users.
+                </p>
+                <div style="display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1rem;">
+                  <span style="padding: 0.25rem 0.75rem; background: rgba(6,182,212,0.2); border-radius: 20px; font-size: 0.8rem;">UI Design</span>
+                  <span style="padding: 0.25rem 0.75rem; background: rgba(8,145,178,0.2); border-radius: 20px; font-size: 0.8rem;">UX Research</span>
+                  <span style="padding: 0.25rem 0.75rem; background: rgba(15,23,42,0.2); border-radius: 20px; font-size: 0.8rem;">Figma</span>
+                  <span style="padding: 0.25rem 0.75rem; background: rgba(8,145,178,0.2); border-radius: 20px; font-size: 0.8rem;">Prototyping</span>
+                </div>
+                <p style="font-size: 0.85rem; opacity: 0.7;">Completed: 2024</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Process Section -->
+        <div style="margin-top: 4rem;">
+          <div class="glass-card" style="padding: 2rem;">
+            <h3 style="margin-bottom: 1.5rem; color: #0891b2; text-align: center;">My Creative Process</h3>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 2rem; text-align: center;">
+              <div>
+                <div style="font-size: 2.5rem; margin-bottom: 1rem;">💡</div>
+                <h4 style="margin-bottom: 0.5rem; color: #0891b2;">Discovery</h4>
+                <p style="font-size: 0.9rem; opacity: 0.8;">
+                  Understanding the project requirements, target audience, and objectives through research and consultation.
+                </p>
+              </div>
+              <div>
+                <div style="font-size: 2.5rem; margin-bottom: 1rem;">🎨</div>
+                <h4 style="margin-bottom: 0.5rem; color: #0891b2;">Design</h4>
+                <p style="font-size: 0.9rem; opacity: 0.8;">
+                  Creating wireframes, mockups, and visual concepts that align with the project goals and brand identity.
+                </p>
+              </div>
+              <div>
+                <div style="font-size: 2.5rem; margin-bottom: 1rem;">🔨</div>
+                <h4 style="margin-bottom: 0.5rem; color: #0891b2;">Development</h4>
+                <p style="font-size: 0.9rem; opacity: 0.8;">
+                  Bringing designs to life with clean, efficient code and implementing interactive features and animations.
+                </p>
+              </div>
+              <div>
+                <div style="font-size: 2.5rem; margin-bottom: 1rem;">✨</div>
+                <h4 style="margin-bottom: 0.5rem; color: #0891b2;">Refinement</h4>
+                <p style="font-size: 0.9rem; opacity: 0.8;">
+                  Testing, gathering feedback, and polishing the final product to ensure optimal performance and user experience.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div style="text-align: center; margin-top: 3rem;">
+          <a href="about.html" class="btn btn-secondary" style="margin: 0.5rem;">Learn More About Me</a>
+          <a href="contact.html" class="btn btn-primary" style="margin: 0.5rem;">Start a Project</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2024 Kalvin. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
